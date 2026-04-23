@@ -7,6 +7,8 @@ import ApiBuilder from './pages/ApiBuilder';
 import SchemaDesigner from './pages/SchemaDesigner';
 import Testing from './pages/Testing';
 import BuildGenerate from './pages/BuildGenerate';
+import Database from './pages/Database';
+import Settings from './pages/Settings';
 
 function App() {
   return (
@@ -21,10 +23,10 @@ function App() {
                 <Route path="/" element={<Dashboard />} />
                 <Route path="/builder" element={<ApiBuilder />} />
                 <Route path="/schema" element={<SchemaDesigner />} />
-                <Route path="/database" element={<div className="p-8 text-center"><h2 className="text-2xl font-bold">Database Connectivity</h2><p className="mt-2 text-on-surface-variant">Database configuration service is starting...</p></div>} />
+                <Route path="/database" element={<Database />} />
                 <Route path="/testing" element={<Testing />} />
                 <Route path="/build" element={<BuildGenerate />} />
-                <Route path="/settings" element={<div className="p-8 text-center"><h2 className="text-2xl font-bold">System Settings</h2><p className="mt-2 text-on-surface-variant">Architecture preferences and global flags.</p></div>} />
+                <Route path="/settings" element={<Settings />} />
               </Routes>
             </div>
           </main>
